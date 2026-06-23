@@ -14,9 +14,9 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 mb-8 pb-8 border-b border-white/10">
           <span className="font-bold text-xl text-white">{t.brandName}</span>
           <div className="flex flex-wrap gap-6 text-sm text-white/60">
-            <a href="#" className="hover:text-white transition-colors">{t.privacyPolicy}</a>
-            <a href="#" className="hover:text-white transition-colors">{t.refundPolicy}</a>
-            <a href="#" className="hover:text-white transition-colors">{t.contact}</a>
+            <a href="/privacy-policy" className="hover:text-white transition-colors">{t.privacyPolicy}</a>
+            <a href="/refund-policy" className="hover:text-white transition-colors">{t.refundPolicy}</a>
+            <a href="/contact" className="hover:text-white transition-colors">{t.contact}</a>
           </div>
           <span className="text-white/40 text-sm">{t.copyright}</span>
         </div>

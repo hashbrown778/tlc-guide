@@ -21,15 +21,14 @@ export default function Hero() {
             {t.heroHeadline}{' '}
             <span className="text-yellow">{t.heroHighlight}</span>
           </h1>
-          <p className="text-lg text-white/80 mb-4">{t.heroSub1}</p>
-          <p className="text-lg text-white/80 mb-10">{t.heroSub2}</p>
+          <p className="text-lg text-white/80 mb-10">{t.heroSub1}</p>
 
           {/* CTAs */}
           <div className="flex flex-col sm:flex-row gap-4 mb-12">
             <BuyButton className="bg-yellow text-dark font-bold text-base px-8 py-4 rounded-xl hover:bg-yellow-dark transition-colors min-h-14 cursor-pointer" />
             <a
               href="#email-capture"
-              className="border-2 border-white/40 text-white font-semibold text-base px-8 py-4 rounded-xl hover:bg-white/10 transition-colors min-h-14 flex items-center justify-center text-center"
+              className="border-2 border-white/60 text-white font-semibold text-base px-8 py-4 rounded-xl hover:bg-white/10 transition-colors min-h-14 flex items-center justify-center text-center"
             >
               {t.freeCta}
             </a>

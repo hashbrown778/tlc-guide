@@ -9,7 +9,6 @@ export default function FAQ() {
   const [open, setOpen] = useState<number | null>(null);
 
   const faqs = [
-    { q: t.faq1q, a: t.faq1a },
     { q: t.faq2q, a: t.faq2a },
     { q: t.faq3q, a: t.faq3a },
     { q: t.faq4q, a: t.faq4a },
@@ -27,7 +26,9 @@ export default function FAQ() {
             <div key={i} className="border-b border-border">
               <div
                 role="button"
+                tabIndex={0}
                 onClick={() => toggle(i)}
+                onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && toggle(i)}
                 className="flex items-center justify-between py-5 cursor-pointer select-none"
               >
                 <span className="font-medium text-dark text-base pr-4">{faq.q}</span>

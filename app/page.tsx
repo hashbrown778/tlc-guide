@@ -1,5 +1,6 @@
 import Navbar from '@/components/Navbar';
 import Hero from '@/components/Hero';
+import SocialProof from '@/components/SocialProof';
 import WhoIsThisFor from '@/components/WhoIsThisFor';
 import ExamCoverage from '@/components/ExamCoverage';
 import Features from '@/components/Features';
@@ -15,6 +16,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <SocialProof />
         <WhoIsThisFor />
         <ExamCoverage />
         <Features />

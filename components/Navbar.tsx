@@ -72,9 +72,9 @@ export default function Navbar() {
   return (
     <nav className="sticky top-0 z-50 bg-bg/90 backdrop-blur border-b border-border">
       <div className="max-w-5xl mx-auto px-6 flex items-center justify-between h-16">
-        <span className="text-navy font-bold text-xl tracking-tight">
+        <a href="/" className="text-navy font-bold text-xl tracking-tight hover:opacity-80 transition-opacity">
           {t.brandName}
-        </span>
+        </a>
         <div className="flex items-center gap-2">
           <LanguageSwitcher />
           <a

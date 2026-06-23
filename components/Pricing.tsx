@@ -29,6 +29,8 @@ export default function Pricing() {
           </ul>
 
           <BuyButton className="w-full bg-yellow text-dark font-bold text-lg py-5 px-8 rounded-xl hover:bg-yellow-dark transition-colors min-h-16 cursor-pointer" />
+
+          <p className="text-muted text-xs text-center mt-4">{t.notSatisfied}</p>
         </div>
       </div>
     </section>

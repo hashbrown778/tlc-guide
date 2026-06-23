@@ -26,7 +26,7 @@ export const translations = {
     // Hero
     heroHeadline: 'Pass the NYC TLC Exam —',
     heroHighlight: 'First Try',
-    heroSub1: 'Practice questions. Full answers. Map practice.',
+    heroSub1: '150+ practice questions, full explanations, and map drills — everything in one PDF.',
     heroSub2: 'Study smart. Pass on the first attempt.',
     buyCta: 'Get the Guide — $24.99',
     freeCta: 'Get 10 Free Questions',
@@ -58,7 +58,7 @@ export const translations = {
     topic5Note: '',
     topic6Label: 'Passenger Assistance & WAV Securement',
     topic6Note: '',
-    mapCallout: "Note: The map section trips up most people — not because it's hard, but because of time pressure and tricky questions. We're the only guide with a real map module.",
+    mapCallout: "Note: The map section trips up most people — not because it's hard, but because of time pressure and tricky questions. We're the only prep guide we've found with a dedicated map module.",
 
     // Features
     featuresHeading: 'What Makes This Different',
@@ -95,11 +95,11 @@ export const translations = {
     faq2q: 'What format does the guide come in?',
     faq2a: 'PDF download, available immediately after purchase.',
     faq3q: 'Is the content up to date?',
-    faq3a: 'Yes. The guide is based on current TLC Rules and NYC Admin Code as of 2026.',
+    faq3a: 'Yes. The guide is based on current TLC Rules and NYC Admin Code as of 2026. We review and update it whenever TLC publishes rule changes. You will always be studying the right material.',
     faq4q: 'Can I study on my phone?',
-    faq4a: 'Yes. The PDF is mobile-optimized and audio files work on any device.',
+    faq4a: 'Yes. The PDF is mobile-optimized and works on any device — iPhone, Android, or tablet. You can also print it if you prefer paper. No app or special software needed.',
     faq5q: 'What if I have a question about the content?',
-    faq5a: 'Email us. We answer within 24 hours.',
+    faq5a: 'Email us at tlcguidetlc@gmail.com. We answer within 24 hours.',
 
     // Footer
     privacyPolicy: 'Privacy Policy',
@@ -107,6 +107,12 @@ export const translations = {
     contact: 'Contact',
     copyright: '© 2026 TLC Exam Prep',
     disclaimer: 'This study guide is an independent product. It is not affiliated with, endorsed by, or produced by the NYC Taxi & Limousine Commission, the City of New York, or PSI Services LLC. All practice questions are original and written from publicly available TLC Rules and NYC Administrative Code.',
+
+    // Social proof
+    socialProofLine: 'Trusted by drivers across NYC',
+
+    // Pricing — refund nudge
+    notSatisfied: 'Not satisfied? Email us within 24 hours — full refund, no questions asked.',
 
     // Thank you page
     thankYouHeading: "You're all set!",
@@ -124,7 +130,7 @@ export const translations = {
 
     heroHeadline: 'Aprueba el examen TLC de NYC —',
     heroHighlight: 'Al primer intento',
-    heroSub1: 'Preguntas de práctica. Respuestas completas. Práctica de mapas.',
+    heroSub1: '150+ preguntas de práctica, explicaciones completas y ejercicios de mapas — todo en un PDF.',
     heroSub2: 'Estudia bien. Aprueba al primer intento.',
     buyCta: 'Obtener la guía — $24.99',
     freeCta: 'Obtener 10 preguntas gratis',
@@ -154,7 +160,7 @@ export const translations = {
     topic5Note: '',
     topic6Label: 'Asistencia al pasajero y sujeción WAV',
     topic6Note: '',
-    mapCallout: 'Nota: La sección de mapas confunde a la mayoría — no porque sea difícil, sino por la presión del tiempo y preguntas engañosas. Somos la única guía con un módulo de mapas real.',
+    mapCallout: 'Nota: La sección de mapas confunde a la mayoría — no porque sea difícil, sino por la presión del tiempo y preguntas engañosas. Somos la única guía de preparación que hemos encontrado con un módulo de mapas dedicado.',
 
     featuresHeading: '¿Qué nos hace diferentes?',
     feat1Title: 'Actualizado para 2026',
@@ -187,17 +193,20 @@ export const translations = {
     faq2q: '¿En qué formato viene la guía?',
     faq2a: 'Descarga en PDF, disponible inmediatamente después de la compra.',
     faq3q: '¿El contenido está actualizado?',
-    faq3a: 'Sí. La guía está basada en las reglas TLC actuales y el Código Administrativo de NYC de 2026.',
+    faq3a: 'Sí. La guía está basada en las reglas TLC actuales y el Código Administrativo de NYC de 2026. La revisamos cada vez que TLC publica cambios en las reglas. Siempre estudiarás el material correcto.',
     faq4q: '¿Puedo estudiar desde mi teléfono?',
-    faq4a: 'Sí. El PDF está optimizado para móviles y los archivos de audio funcionan en cualquier dispositivo.',
+    faq4a: 'Sí. El PDF está optimizado para móviles y funciona en cualquier dispositivo — iPhone, Android o tablet. También puedes imprimirlo si prefieres papel. No necesitas ninguna app ni software especial.',
     faq5q: '¿Qué hago si tengo una pregunta sobre el contenido?',
-    faq5a: 'Escríbenos. Respondemos en 24 horas.',
+    faq5a: 'Escríbenos a tlcguidetlc@gmail.com. Respondemos en 24 horas.',
 
     privacyPolicy: 'Política de privacidad',
     refundPolicy: 'Política de reembolso',
     contact: 'Contacto',
     copyright: '© 2026 TLC Exam Prep',
     disclaimer: 'Esta guía de estudio es un producto independiente. No está afiliada, aprobada ni producida por la Comisión de Taxis y Limusinas de NYC, la Ciudad de Nueva York, ni PSI Services LLC. Todas las preguntas de práctica son originales y están basadas en las Reglas TLC y el Código Administrativo de NYC disponibles al público.',
+
+    socialProofLine: 'La confianza de conductores en toda NYC',
+    notSatisfied: '¿No estás satisfecho? Escríbenos en 24 horas — reembolso completo, sin preguntas.',
 
     thankYouHeading: '¡Todo listo!',
     thankYouText: 'Revisa tu correo para el enlace de descarga. Estás un paso más cerca de aprobar el examen TLC.',
@@ -214,7 +223,7 @@ export const translations = {
 
     heroHeadline: "Réussis l'examen TLC de NYC —",
     heroHighlight: 'Du premier coup',
-    heroSub1: "Questions d'entraînement. Réponses complètes. Pratique des cartes.",
+    heroSub1: "150+ questions d'entraînement, explications complètes et exercices de cartes — tout en un PDF.",
     heroSub2: 'Étudie bien. Réussis du premier coup.',
     buyCta: 'Obtenir le guide — $24.99',
     freeCta: '10 questions gratuites',
@@ -244,7 +253,7 @@ export const translations = {
     topic5Note: '',
     topic6Label: 'Assistance aux passagers et fixation WAV',
     topic6Note: '',
-    mapCallout: "Remarque: La section cartes piège la plupart des gens — non pas parce qu'elle est difficile, mais à cause de la pression du temps et des questions trompeuses. Nous sommes le seul guide avec un vrai module de cartes.",
+    mapCallout: "Remarque: La section cartes piège la plupart des gens — non pas parce qu'elle est difficile, mais à cause de la pression du temps et des questions trompeuses. Nous sommes le seul guide de préparation que nous ayons trouvé avec un module de cartes dédié.",
 
     featuresHeading: 'Ce qui nous distingue',
     feat1Title: 'Mis à jour pour 2026',
@@ -277,17 +286,20 @@ export const translations = {
     faq2q: 'Dans quel format est le guide?',
     faq2a: "Téléchargement PDF, disponible immédiatement après l'achat.",
     faq3q: 'Le contenu est-il à jour?',
-    faq3a: 'Oui. Le guide est basé sur les règles TLC actuelles et le Code administratif de NYC de 2026.',
+    faq3a: "Oui. Le guide est basé sur les règles TLC actuelles et le Code administratif de NYC de 2026. Nous le révisons chaque fois que le TLC publie des changements de règles. Vous étudierez toujours le bon contenu.",
     faq4q: 'Puis-je étudier sur mon téléphone?',
-    faq4a: "Oui. Le PDF est optimisé pour mobile et les fichiers audio fonctionnent sur n'importe quel appareil.",
+    faq4a: "Oui. Le PDF est optimisé pour mobile et fonctionne sur n'importe quel appareil — iPhone, Android ou tablette. Vous pouvez aussi l'imprimer si vous préférez le papier. Aucune application ou logiciel spécial n'est nécessaire.",
     faq5q: "Que faire si j'ai une question sur le contenu?",
-    faq5a: 'Envoyez-nous un email. Nous répondons dans les 24 heures.',
+    faq5a: 'Envoyez-nous un email à tlcguidetlc@gmail.com. Nous répondons dans les 24 heures.',
 
     privacyPolicy: 'Politique de confidentialité',
     refundPolicy: 'Politique de remboursement',
     contact: 'Contact',
     copyright: '© 2026 TLC Exam Prep',
     disclaimer: "Ce guide d'étude est un produit indépendant. Il n'est pas affilié à, approuvé par, ou produit par la Commission des Taxis & Limousines de NYC, la Ville de New York, ou PSI Services LLC. Toutes les questions d'entraînement sont originales et rédigées à partir des règles TLC et du Code administratif de NYC disponibles au public.",
+
+    socialProofLine: 'Approuvé par des chauffeurs à travers NYC',
+    notSatisfied: "Pas satisfait? Écrivez-nous dans les 24 heures — remboursement complet, sans questions.",
 
     thankYouHeading: "C'est tout bon!",
     thankYouText: "Vérifiez votre email pour le lien de téléchargement. Vous êtes un pas de plus vers la réussite de l'examen TLC.",
@@ -304,7 +316,7 @@ export const translations = {
 
     heroHeadline: 'Сдай экзамен TLC в Нью-Йорке —',
     heroHighlight: 'С первого раза',
-    heroSub1: 'Тренировочные вопросы. Полные ответы. Практика карт.',
+    heroSub1: '150+ тренировочных вопросов, подробные объяснения и упражнения по картам — всё в одном PDF.',
     heroSub2: 'Учись правильно. Сдай с первой попытки.',
     buyCta: 'Получить гид — $24.99',
     freeCta: 'Получить 10 бесплатных вопросов',
@@ -334,7 +346,7 @@ export const translations = {
     topic5Note: '',
     topic6Label: 'Помощь пассажирам и крепление WAV',
     topic6Note: '',
-    mapCallout: 'Примечание: Раздел с картами ставит большинство в тупик — не потому, что он сложный, а из-за давления времени и каверзных вопросов. Мы единственный гид с реальным модулем по картам.',
+    mapCallout: 'Примечание: Раздел с картами ставит большинство в тупик — не потому, что он сложный, а из-за давления времени и каверзных вопросов. Из всех найденных нами гидов, только наш содержит специальный модуль по картам.',
 
     featuresHeading: 'Что делает нас особенными',
     feat1Title: 'Обновлено для 2026',
@@ -367,17 +379,20 @@ export const translations = {
     faq2q: 'В каком формате предоставляется гид?',
     faq2a: 'Загрузка в PDF, доступна сразу после оплаты.',
     faq3q: 'Содержание актуальное?',
-    faq3a: 'Да. Гид основан на актуальных правилах TLC и Административном кодексе NYC по состоянию на 2026 год.',
+    faq3a: 'Да. Гид основан на актуальных правилах TLC и Административном кодексе NYC по состоянию на 2026 год. Мы проверяем и обновляем его каждый раз, когда TLC публикует изменения. Вы всегда будете изучать правильный материал.',
     faq4q: 'Можно учиться с телефона?',
-    faq4a: 'Да. PDF оптимизирован для мобильных устройств, а аудиофайлы работают на любом устройстве.',
+    faq4a: 'Да. PDF оптимизирован для мобильных устройств и работает на любом устройстве — iPhone, Android или планшете. Его также можно распечатать. Никаких приложений или специального программного обеспечения не требуется.',
     faq5q: 'Что если у меня есть вопрос по содержанию?',
-    faq5a: 'Напишите нам. Мы отвечаем в течение 24 часов.',
+    faq5a: 'Напишите нам на tlcguidetlc@gmail.com. Мы отвечаем в течение 24 часов.',
 
     privacyPolicy: 'Политика конфиденциальности',
     refundPolicy: 'Политика возврата',
     contact: 'Контакт',
     copyright: '© 2026 TLC Exam Prep',
     disclaimer: 'Это учебное пособие является независимым продуктом. Оно не связано, не одобрено и не произведено Комиссией по такси и лимузинам NYC, Городом Нью-Йорк или PSI Services LLC. Все тренировочные вопросы оригинальны и составлены на основе общедоступных Правил TLC и Административного кодекса NYC.',
+
+    socialProofLine: 'Доверяют водители по всему Нью-Йорку',
+    notSatisfied: 'Не доволен? Напишите нам в течение 24 часов — полный возврат, без вопросов.',
 
     thankYouHeading: 'Всё готово!',
     thankYouText: 'Проверьте почту для получения ссылки на скачивание. Вы на шаг ближе к сдаче экзамена TLC.',
@@ -394,7 +409,7 @@ export const translations = {
 
     heroHeadline: 'NYC TLC পরীক্ষায় পাস করুন —',
     heroHighlight: 'প্রথম চেষ্টায়',
-    heroSub1: 'অনুশীলন প্রশ্ন। সম্পূর্ণ উত্তর। মানচিত্র অনুশীলন।',
+    heroSub1: '১৫০+ অনুশীলন প্রশ্ন, সম্পূর্ণ ব্যাখ্যা এবং মানচিত্র অনুশীলন — সব একটি PDF-এ।',
     heroSub2: 'বুদ্ধিমানভাবে পড়ুন। প্রথম চেষ্টায় পাস করুন।',
     buyCta: 'গাইড নিন — $24.99',
     freeCta: '১০টি বিনামূল্যে প্রশ্ন পান',
@@ -424,7 +439,7 @@ export const translations = {
     topic5Note: '',
     topic6Label: 'যাত্রী সহায়তা ও WAV নিরাপত্তা',
     topic6Note: '',
-    mapCallout: 'দ্রষ্টব্য: মানচিত্র বিভাগ বেশিরভাগকে হোঁচট দেয় — কঠিন বলে নয়, বরং সময়ের চাপ এবং চতুর প্রশ্নের কারণে। আমরাই একমাত্র গাইড যেখানে একটি আসল মানচিত্র মডিউল আছে।',
+    mapCallout: 'দ্রষ্টব্য: মানচিত্র বিভাগ বেশিরভাগকে হোঁচট দেয় — কঠিন বলে নয়, বরং সময়ের চাপ এবং চতুর প্রশ্নের কারণে। আমরা যত গাইড খুঁজেছি তার মধ্যে একমাত্র এই গাইডে একটি ডেডিকেটেড মানচিত্র মডিউল আছে।',
 
     featuresHeading: 'এটি কেন আলাদা',
     feat1Title: '২০২৬ এর জন্য আপডেট',
@@ -457,17 +472,20 @@ export const translations = {
     faq2q: 'গাইড কোন ফরম্যাটে আসে?',
     faq2a: 'PDF ডাউনলোড, কেনার পরপরই পাওয়া যাবে।',
     faq3q: 'বিষয়বস্তু কি আপডেট করা?',
-    faq3a: 'হ্যাঁ। গাইডটি ২০২৬ সালের বর্তমান TLC নিয়ম এবং NYC প্রশাসনিক কোডের উপর ভিত্তি করে।',
+    faq3a: 'হ্যাঁ। গাইডটি ২০২৬ সালের বর্তমান TLC নিয়ম এবং NYC প্রশাসনিক কোডের উপর ভিত্তি করে। TLC নতুন নিয়ম প্রকাশ করলে আমরা গাইড আপডেট করি। আপনি সবসময় সঠিক বিষয়বস্তু পড়বেন।',
     faq4q: 'ফোনে পড়া যাবে?',
-    faq4a: 'হ্যাঁ। PDF মোবাইলের জন্য অপ্টিমাইজ করা এবং অডিও ফাইলগুলি যেকোনো ডিভাইসে কাজ করে।',
+    faq4a: 'হ্যাঁ। PDF মোবাইলের জন্য অপ্টিমাইজ করা এবং যেকোনো ডিভাইসে কাজ করে — iPhone, Android বা ট্যাবলেট। চাইলে প্রিন্টও করতে পারবেন। কোনো অ্যাপ বা বিশেষ সফটওয়্যার লাগবে না।',
     faq5q: 'বিষয়বস্তু নিয়ে প্রশ্ন থাকলে কী করব?',
-    faq5a: 'আমাদের ইমেল করুন। আমরা ২৪ ঘণ্টার মধ্যে উত্তর দিই।',
+    faq5a: 'tlcguidetlc@gmail.com-এ ইমেল করুন। আমরা ২৪ ঘণ্টার মধ্যে উত্তর দিই।',
 
     privacyPolicy: 'গোপনীয়তা নীতি',
     refundPolicy: 'ফেরত নীতি',
     contact: 'যোগাযোগ',
     copyright: '© ২০২৬ TLC Exam Prep',
     disclaimer: 'এই অধ্যয়ন গাইড একটি স্বাধীন পণ্য। এটি NYC ট্যাক্সি ও লিমুজিন কমিশন, নিউ ইয়র্ক শহর বা PSI Services LLC দ্বারা অনুমোদিত বা উৎপাদিত নয়। সমস্ত অনুশীলন প্রশ্ন মৌলিক এবং TLC নিয়ম ও NYC প্রশাসনিক কোড থেকে লেখা।',
+
+    socialProofLine: 'NYC জুড়ে চালকদের বিশ্বস্ত',
+    notSatisfied: 'সন্তুষ্ট নন? ২৪ ঘণ্টার মধ্যে আমাদের ইমেইল করুন — সম্পূর্ণ ফেরত, কোনো প্রশ্ন ছাড়া।',
 
     thankYouHeading: 'সব ঠিক আছে!',
     thankYouText: 'ডাউনলোড লিংকের জন্য আপনার ইমেল দেখুন। TLC পরীক্ষায় পাস করার এক ধাপ কাছে এলেন।',
@@ -484,7 +502,7 @@ export const translations = {
 
     heroHeadline: 'اجتز اختبار TLC في نيويورك —',
     heroHighlight: 'من المحاولة الأولى',
-    heroSub1: 'أسئلة تدريبية. إجابات كاملة. تدريب على الخرائط.',
+    heroSub1: '150+ سؤال تدريبي، شروحات كاملة، وتمارين خرائط — كل شيء في PDF واحد.',
     heroSub2: 'ادرس بذكاء. انجح من المحاولة الأولى.',
     buyCta: 'احصل على الدليل — $24.99',
     freeCta: 'احصل على 10 أسئلة مجانية',
@@ -514,7 +532,7 @@ export const translations = {
     topic5Note: '',
     topic6Label: 'مساعدة الركاب وتأمين WAV',
     topic6Note: '',
-    mapCallout: 'ملاحظة: قسم الخرائط يُربك معظم الناس — ليس لأنه صعب، بل بسبب ضغط الوقت والأسئلة المخادعة. نحن الدليل الوحيد الذي يحتوي على وحدة خرائط حقيقية.',
+    mapCallout: 'ملاحظة: قسم الخرائط يُربك معظم الناس — ليس لأنه صعب، بل بسبب ضغط الوقت والأسئلة المخادعة. نحن الدليل التحضيري الوحيد الذي وجدناه مع وحدة خرائط مخصصة.',
 
     featuresHeading: 'ما الذي يجعلنا مختلفين',
     feat1Title: 'محدّث لعام 2026',
@@ -547,17 +565,20 @@ export const translations = {
     faq2q: 'في أي تنسيق يأتي الدليل؟',
     faq2a: 'تنزيل PDF، متاح فوراً بعد الشراء.',
     faq3q: 'هل المحتوى محدّث؟',
-    faq3a: 'نعم. الدليل مبني على قواعد TLC الحالية وقانون إداري NYC لعام 2026.',
+    faq3a: 'نعم. الدليل مبني على قواعد TLC الحالية وقانون إداري NYC لعام 2026. نراجعه ونحدّثه في كل مرة تنشر فيها TLC تغييرات في القواعد. ستدرس دائماً المادة الصحيحة.',
     faq4q: 'هل يمكنني الدراسة من هاتفي؟',
-    faq4a: 'نعم. ملف PDF محسّن للهواتف وتعمل الملفات الصوتية على أي جهاز.',
+    faq4a: 'نعم. ملف PDF محسّن للهواتف ويعمل على أي جهاز — iPhone أو Android أو جهاز لوحي. يمكنك أيضاً طباعته إذا كنت تفضل الورق. لا تحتاج إلى أي تطبيق أو برنامج خاص.',
     faq5q: 'ماذا أفعل إذا كان لدي سؤال عن المحتوى؟',
-    faq5a: 'راسلنا عبر البريد الإلكتروني. نجيب خلال 24 ساعة.',
+    faq5a: 'راسلنا على tlcguidetlc@gmail.com. نجيب خلال 24 ساعة.',
 
     privacyPolicy: 'سياسة الخصوصية',
     refundPolicy: 'سياسة الاسترداد',
     contact: 'تواصل معنا',
     copyright: '© 2026 TLC Exam Prep',
     disclaimer: 'هذا الدليل الدراسي منتج مستقل. إنه غير مرتبط أو معتمد أو منتج من قِبل لجنة سيارات الأجرة والليموزين في NYC أو مدينة نيويورك أو PSI Services LLC. جميع أسئلة التدريب أصلية ومكتوبة من قواعد TLC والقانون الإداري لمدينة نيويورك المتاحة للعموم.',
+
+    socialProofLine: 'موثوق به من السائقين في جميع أنحاء NYC',
+    notSatisfied: 'غير راضٍ؟ راسلنا خلال 24 ساعة — استرداد كامل، بدون أسئلة.',
 
     thankYouHeading: 'كل شيء جاهز!',
     thankYouText: 'تحقق من بريدك الإلكتروني للحصول على رابط التنزيل. أنت خطوة أقرب لاجتياز اختبار TLC.',
